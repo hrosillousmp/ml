@@ -1,0 +1,19 @@
+artifact_path: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160/models/m-7232111e9c484b55bdc5ac9bdd0bcd29/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.1
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.10.18
+    streamable: false
+mlflow_version: 3.3.2
+model_id: m-7232111e9c484b55bdc5ac9bdd0bcd29
+model_size_bytes: 10338
+model_uuid: m-7232111e9c484b55bdc5ac9bdd0bcd29
+prompts: null
+run_id: cca80996b2ee40ae93c70f5626ae14df
+utc_time_created: '2026-06-11 17:32:21.309579'

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160/fb8c397389fa45b996c3bd613b68ba3d/artifacts
+end_time: 1781199149299
+entry_point_name: ''
+experiment_id: '633100290588423160'
+lifecycle_stage: active
+run_id: fb8c397389fa45b996c3bd613b68ba3d
+run_name: APRO
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781198962427
+status: 3
+tags: []
+user_id: HebertoRosillo

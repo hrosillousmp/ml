@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160/23cd7cc7dabe424e8e56300f0e12c7ff/artifacts
+end_time: 1781198873685
+entry_point_name: ''
+experiment_id: '633100290588423160'
+lifecycle_stage: active
+run_id: 23cd7cc7dabe424e8e56300f0e12c7ff
+run_name: CAMPUS MONTERRICO_ADMINISTRACION_2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781198865768
+status: 3
+tags: []
+user_id: HebertoRosillo

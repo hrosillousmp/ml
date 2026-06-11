@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160/models/m-89c29805191148e29eba6da2f669f713/artifacts
+creation_timestamp: 1781199163799
+experiment_id: '633100290588423160'
+last_updated_timestamp: 1781199167898
+model_id: m-89c29805191148e29eba6da2f669f713
+model_type: null
+name: model_registry
+source_run_id: e6d841a5cca84a7ebd2315c764b7dea1
+status: 2
+status_message: null

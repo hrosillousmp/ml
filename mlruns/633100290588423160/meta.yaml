@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160
+creation_time: 1781198853024
+experiment_id: '633100290588423160'
+last_update_time: 1781198853024
+lifecycle_stage: active
+name: Forecast_UPC_Prophet_Tasas_Optuna

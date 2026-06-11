@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160/b989c968ebab4310839fe4386ffb7f8b/artifacts
+end_time: 1781199193526
+entry_point_name: ''
+experiment_id: '633100290588423160'
+lifecycle_stage: active
+run_id: b989c968ebab4310839fe4386ffb7f8b
+run_name: CAMPUS MONTERRICO_CONTABILIDAD_2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781199184944
+status: 3
+tags: []
+user_id: HebertoRosillo

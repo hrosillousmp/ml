@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/HebertoRosillo/Documents/ML/Ocupabilidad_Laurate/mlruns/633100290588423160/4d6a4b08ee59423d8cf89fefdaf6d35c/artifacts
+end_time: 1781198957322
+entry_point_name: ''
+experiment_id: '633100290588423160'
+lifecycle_stage: active
+run_id: 4d6a4b08ee59423d8cf89fefdaf6d35c
+run_name: CAMPUS VILLA_CONTABILIDAD_3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781198949137
+status: 3
+tags: []
+user_id: HebertoRosillo
